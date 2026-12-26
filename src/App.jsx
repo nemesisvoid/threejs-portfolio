@@ -7,7 +7,7 @@ import Hero from './sections/Hero';
 import Navbar from './sections/Navbar';
 import Projects from './sections/Projects';
 import Footer from './sections/Footer';
-import Experience from './sections/Experience';
+// import Experience from './sections/Experience';
 
 const App = () => {
   return (
@@ -19,7 +19,7 @@ const App = () => {
         <About />
         <Projects />
         {/* <Clients /> */}
-        <Experience />
+        {/* <Experience /> */}
         <Contact />
         <Footer />
       </main>

@@ -56,189 +56,109 @@ export const clientReviews = [
   },
 ];
 
+const projectTags = {
+  react: { name: 'React.js', path: '/assets/react.svg' },
+  nextjs: { name: 'Next.js', path: '/svgs/nextjs.svg' },
+  typescript: { name: 'TypeScript', path: '/assets/typescript.png' },
+  tailwind: { name: 'TailwindCSS', path: '/assets/tailwindcss.png' },
+};
+
 export const myProjects = [
   {
-    title: 'Wild Oasis - Cabin Booking Website',
-    desc: 'Wild Oasis is a modern and intuitive online cabin booking platform designed to provide users with a seamless experience for discovering and reserving unique cabin getaways. Wild Oasis offers a fast, responsive, and visually appealing interface.',
-    subdesc:
-      'Built using the cutting-edge technologies with Next.js 14, React and Tailwind CSS. Wild Oasis is designed for optimal performance easy user experience.',
-    href: 'https://wild-oasis-app-iota.vercel.app/',
-    texture: '/textures/project/project1.mp4',
-    logo: '/assets/project-logo1.png',
+    title: 'Bizabeza - Travel and Experiences Marketplace',
+    desc: 'A Nigerian marketplace where people book stays, transport and local experiences in one checkout, on the web and in the Android and iOS apps.',
+    subdesc: 'I worked on the design and layout of the mobile app, fixed bugs and styling issues, and worked on the website.',
+    href: 'https://bizabeza.com/',
+    texture: '/textures/project/bizabeza.mp4',
+    logo: '/assets/logo-bizabeza.png',
     logoStyle: {
-      backgroundColor: '#2A1816',
-      border: '0.2px solid #36201D',
-      boxShadow: '0px 0px 60px 0px #AA3C304D',
+      backgroundColor: '#FFFFFF',
+      border: '0.2px solid #D0D5DD',
+      boxShadow: '0px 0px 60px 0px #00E07A4D',
     },
     spotlight: '/assets/spotlight1.png',
-    tags: [
-      {
-        id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
-      },
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-
-      {
-        id: 3,
-        name: 'Next Js',
-        path: '/svgs/nextjs.svg',
-      },
-    ],
+    tags: [projectTags.react, projectTags.nextjs, projectTags.tailwind],
   },
   {
-    title: 'Shikinimoni - Online Real Estate Website',
-    desc: 'Developed a sleek and modern real estate website focused on selling and renting houses. The platform features a user-friendly interface, smooth animations, and a clean, minimalist design to ensure a seamless browsing experience. It provides intuitive navigation for users to explore property listings, filter options, and access detailed information with ease.',
-    subdesc:
-      'Built using the cutting-edge technologies with Next.js, React and Tailwind CSS. Wild Oasis is built for a simple and responsive interface.',
-    href: 'https://wild-oasis-app-iota.vercel.app/',
-    texture: '/textures/project/project5.mp4',
-    logo: '/assets/project-logo6.png',
+    title: 'Zenn - Online Store',
+    desc: 'An online store where products have their own colours, sizes, prices and stock. Shoppers can fill a bag before signing in, pay with Paystack and request refunds.',
+    subdesc: 'Built with Next.js, Prisma and PostgreSQL, with an admin dashboard for products, orders and sales.',
+    href: 'https://zenn-ecommerce.vercel.app/',
+    texture: '/textures/project/zenn.mp4',
+    logo: '/assets/logo-zenn.svg',
     logoStyle: {
-      backgroundColor: '#1C1A43',
-      border: '0.2px solid #252262',
-      boxShadow: '0px 0px 60px 0px #635BFF4D',
+      backgroundColor: '#17140F',
+      border: '0.2px solid #3A3224',
+      boxShadow: '0px 0px 60px 0px #C5A05A4D',
     },
     spotlight: '/assets/spotlight1.png',
-    tags: [
-      {
-        id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
-      },
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-
-      {
-        id: 3,
-        name: 'Next Js',
-        path: '/svgs/nextjs.svg',
-      },
-    ],
+    tags: [projectTags.react, projectTags.nextjs, projectTags.typescript, projectTags.tailwind],
   },
-  // {
-  //   title: 'LiveDoc - Real-Time Google Docs Clone',
-  //   desc: 'LiveDoc is a powerful collaborative app that elevates the capabilities of real-time document editing. As an enhanced version of Google Docs, It supports millions of collaborators simultaneously, ensuring that every change is captured instantly and accurately.',
-  //   subdesc:
-  //     'With LiveDoc, users can experience the future of collaboration, where multiple contributors work together in real time without any lag, by using Next.js and Liveblocks newest features.',
-  //   href: 'https://www.youtube.com/watch?v=y5vE8y_f_OM',
-  //   texture: '/textures/project/project2.mp4',
-  //   logo: '/assets/project-logo2.png',
-  //   logoStyle: {
-  //     backgroundColor: '#13202F',
-  //     border: '0.2px solid #17293E',
-  //     boxShadow: '0px 0px 60px 0px #2F6DB54D',
-  //   },
-  //   spotlight: '/assets/spotlight2.png',
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: 'React.js',
-  //       path: '/assets/react.svg',
-  //     },
-  //     {
-  //       id: 2,
-  //       name: 'TailwindCSS',
-  //       path: 'assets/tailwindcss.png',
-  //     },
-  //     {
-  //       id: 3,
-  //       name: 'TypeScript',
-  //       path: '/assets/typescript.png',
-  //     },
-  //     {
-  //       id: 4,
-  //       name: 'Framer Motion',
-  //       path: '/assets/framer.png',
-  //     },
-  //   ],
-  // },
   {
-    title: 'CarePulse - Health Management System',
-    desc: 'An innovative healthcare platform designed to streamline essential medical processes. It simplifies patient registration, appointment scheduling, and medical record management, providing a seamless experience for both healthcare providers and patients.',
-    subdesc:
-      'With a focus on efficiency, CarePulse integrates complex forms and SMS notifications, by using Next.js, Appwrite, Twillio and Sentry that enhance operational workflows.',
-    href: 'https://healthcare-carepulse-app.vercel.app/',
-    texture: '/textures/project/project3.mp4',
-    logo: '/assets/project-logo3.png',
+    title: 'MedAssist AI - Telehealth and Appointment Booking',
+    desc: 'Patients book in-person or video visits, message their doctor in real time and receive a visit summary. Google Gemini reviews the intake form and drafts notes for the doctor to edit.',
+    subdesc: 'Built with Next.js, Prisma, PostgreSQL, Socket.IO and LiveKit, with separate patient, doctor and admin dashboards.',
+    href: 'https://github.com/nemesisvoid/med-assist-ai',
+    linkLabel: 'View Code',
+    texture: '/textures/project/medassist.mp4',
+    logo: '/assets/logo-medassist.svg',
     logoStyle: {
-      backgroundColor: '#60f5a1',
-      background: 'linear-gradient(0deg, #60F5A150, #60F5A150), linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(208, 213, 221, 0.8) 100%)',
-      border: '0.2px solid rgba(208, 213, 221, 1)',
-      boxShadow: '0px 0px 60px 0px rgba(35, 131, 96, 0.3)',
+      backgroundColor: '#2563EB',
+      border: '0.2px solid #3B82F6',
+      boxShadow: '0px 0px 60px 0px #2563EB4D',
     },
-    spotlight: '/assets/spotlight3.png',
-    tags: [
-      {
-        id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
-      },
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-      {
-        id: 3,
-        name: 'TypeScript',
-        path: '/assets/typescript.png',
-      },
-      {
-        id: 4,
-        name: 'Framer Motion',
-        path: '/assets/framer.png',
-      },
-    ],
+    spotlight: '/assets/spotlight1.png',
+    tags: [projectTags.react, projectTags.nextjs, projectTags.typescript, projectTags.tailwind],
   },
-  // {
-  //   title: 'Horizon - Online Banking Platform',
-  //   desc: 'Horizon is a comprehensive online banking platform that offers users a centralized finance management dashboard. It allows users to connect multiple bank accounts, monitor real-time transactions, and seamlessly transfer money to other users.',
-  //   subdesc:
-  //     'Built with Next.js 14 Appwrite, Dwolla and Plaid, Horizon ensures a smooth and secure banking experience, tailored to meet the needs of modern consumers.',
-  //   href: 'https://www.youtube.com/watch?v=PuOVqP_cjkE',
-  //   texture: '/textures/project/project4.mp4',
-  //   logo: '/assets/project-logo4.png',
-  //   logoStyle: {
-  //     backgroundColor: '#0E1F38',
-  //     border: '0.2px solid #0E2D58',
-  //     boxShadow: '0px 0px 60px 0px #2F67B64D',
-  //   },
-  //   spotlight: '/assets/spotlight4.png',
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: 'React.js',
-  //       path: '/assets/react.svg',
-  //     },
-  //     {
-  //       id: 2,
-  //       name: 'TailwindCSS',
-  //       path: 'assets/tailwindcss.png',
-  //     },
-  //     {
-  //       id: 3,
-  //       name: 'TypeScript',
-  //       path: '/assets/typescript.png',
-  //     },
-  //     {
-  //       id: 4,
-  //       name: 'Framer Motion',
-  //       path: '/assets/framer.png',
-  //     },
-  //   ],
-  // },
   {
-    title: 'Nike - Shoe Shopping Website',
-    desc: 'Nike is a simple e-commerce shoe shopping website i built using the web basics like HTML and CSS, It combines smooth animations and user-friendly interface.',
-    subdesc: 'Built using HTML and Tailwind CSS.',
+    title: 'UITH - Teaching Hospital Website',
+    desc: 'The public website of the University of Ilorin Teaching Hospital. Patients can find medical services, departments, clinic days and emergency information, and students can find schools and admissions.',
+    subdesc: 'I built it with React, TypeScript and Tailwind CSS as part of my work at the hospital, where I also build the online application and payslip systems.',
+    href: 'https://uithilorin.org.ng/',
+    texture: '/textures/project/uith.mp4',
+    logo: '/assets/logo-uith.png',
+    logoStyle: {
+      backgroundColor: '#FFFFFF',
+      border: '0.2px solid #D0D5DD',
+      boxShadow: '0px 0px 60px 0px #6B3F7A66',
+    },
+    spotlight: '/assets/spotlight1.png',
+    tags: [projectTags.react, projectTags.typescript, projectTags.tailwind],
+  },
+  {
+    title: 'NECA ICT Academy - Digital Skills Platform',
+    desc: "A learning platform from the Nigeria Employers' Consultative Association, with courses in programming, design and digital marketing for young Nigerians.",
+    subdesc: 'I contributed to the frontend: building interface components, connecting APIs and refactoring existing code.',
+    href: 'https://www.necaictacademy.org',
+    texture: '/textures/project/neca.mp4',
+    logo: '/assets/logo-neca.png',
+    logoStyle: {
+      backgroundColor: '#FFFFFF',
+      border: '0.2px solid #D0D5DD',
+      boxShadow: '0px 0px 60px 0px #E0261F4D',
+    },
+    spotlight: '/assets/spotlight1.png',
+    tags: [projectTags.react, projectTags.nextjs, projectTags.tailwind],
+  },
+  {
+    title: 'Bigmo - Designer Portfolio',
+    desc: 'An animated portfolio for a video editor and graphic designer, with a page for each project and an admin where the designer uploads and edits their own videos and images.',
+    subdesc: 'Built with Next.js, GSAP, Prisma and Cloudflare R2.',
+    href: 'https://bigmo-portfolio-website.vercel.app/',
+    texture: '/textures/project/bigmo.mp4',
+    logo: '/assets/logo-bigmo.png',
+    logoStyle: {
+      backgroundColor: '#141414',
+      border: '0.2px solid #333333',
+      boxShadow: '0px 0px 60px 0px #E6E7E026',
+    },
+    spotlight: '/assets/spotlight1.png',
+    tags: [projectTags.react, projectTags.nextjs, projectTags.typescript, projectTags.tailwind],
+  },
+  {
+    title: 'Nike - Landing Page',
+    desc: 'A landing page for a Nike shoe store, built as a practice project.',
+    subdesc: 'Built with HTML and Tailwind CSS.',
     href: 'https://prismatic-babka-91c386.netlify.app/',
     texture: '/textures/project/project7.mp4',
     logo: '/assets/project-logo7.png',
@@ -248,39 +168,7 @@ export const myProjects = [
       boxShadow: '0px 0px 60px 0px #AA3C304D',
     },
     spotlight: '/assets/spotlight5.png',
-    tags: [
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-    ],
-  },
-  {
-    title: 'Manage - Simple Landing Page',
-    desc: 'Manage is a landing page exploring a potential solution for software teams struggling with daily task organization. The concept emphasizes intuitive task creation, real-time progress visualization, and seamless team collaboration.',
-    subdesc: 'Built with HTML and CSS.',
-    href: 'https://lively-zuccutto-2be4be.netlify.app/',
-    texture: '/textures/project/project8.mp4',
-    logo: '/assets/project-logo8.svg',
-    logoStyle: {
-      backgroundColor: '#2A1816',
-      border: '0.2px solid #36201D',
-      boxShadow: '0px 0px 60px 0px #AA3C304D',
-    },
-    spotlight: '/assets/spotlight5.png',
-    tags: [
-      {
-        id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
-      },
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-    ],
+    tags: [projectTags.tailwind],
   },
 ];
 
@@ -288,10 +176,12 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
   return {
     deskScale: isSmall ? 0.05 : isMobile ? 0.06 : 0.065,
     deskPosition: isMobile ? [0.5, -4.5, 0] : [0.25, -5.5, 0],
-    cubePosition: isSmall ? [4, -5, 0] : isMobile ? [9, -8, -2] : isTablet ? [5, -5, 0] : [12, -7.5, 0],
+    cubePosition: isSmall ? [3, 0, 0] : isMobile ? [6, 0, -2] : isTablet ? [5, -5, 0] : [12, -7.5, 0],
     reactLogoPosition: isSmall ? [3, 4, 0] : isMobile ? [4, 2, 0] : isTablet ? [5, 4, 0] : [7, 3, 0],
     ringPosition: isSmall ? [-5, 7, 0] : isMobile ? [-12, 9, 0] : isTablet ? [-12, 10, 0] : [-24, 10, 0],
     targetPosition: isSmall ? [-5, -10, -10] : isMobile ? [-4, -10, -8] : isTablet ? [-11, -7, -10] : [-16, -10, -9],
+    rubiksCubePosition: isSmall ? [-3.5, -3, 0] : isMobile ? [-4.5, -3.5, 0] : isTablet ? [-8, -6, 0] : [-11, -6, 0],
+    rubiksCubeScale: isSmall ? 0.48 : isMobile ? 0.55 : isTablet ? 0.65 : 0.65,
   };
 };
 

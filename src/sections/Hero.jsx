@@ -9,7 +9,8 @@ import { useMediaQuery } from 'react-responsive';
 // import Target from '../components/Target';
 import ReactLogo from '../components/ReactLogo';
 import { calculateSizes } from '../constants';
-import Cube from '../components/Cube';
+// import Cube from '../components/Cube';
+import RubiksCube from '../components/RubiksCube';
 import Rings from '../components/Rings';
 import HeroCamera from '../components/HeroCamera';
 import Button from '../components/Button';
@@ -51,7 +52,11 @@ const Hero = () => {
             <group>
               {/* <Target position={sizes.targetPosition} /> */}
               <ReactLogo position={sizes.reactLogoPosition} />
-              <Cube position={sizes.cubePosition} />
+              {/* <Cube position={sizes.cubePosition} /> */}
+              <RubiksCube
+                position={sizes.cubePosition}
+                scale={sizes.rubiksCubeScale}
+              />
               <Rings position={sizes.ringPosition} />
             </group>
 

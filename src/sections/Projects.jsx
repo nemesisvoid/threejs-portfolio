@@ -41,7 +41,7 @@ const Projects = () => {
             <img
               src={currentProject.logo}
               alt=''
-              className='shadow-sm h-10 w-10 object-contain'
+              className='shadow-sm h-10 w-auto object-contain'
             />
           </div>
           <div className='flex flex-col gap-5 text-white'>
@@ -69,7 +69,7 @@ const Projects = () => {
               target='_blank'
               rel='noreferrer'
               className='flex items-center gap-2 cursor-pointer text-white-600 z-10'>
-              <p>Live Site</p>
+              <p>{currentProject.linkLabel ?? 'Live Site'}</p>
               <img
                 src='assets/arrow-up.png'
                 className='w-3 h-3'

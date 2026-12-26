@@ -27,7 +27,9 @@ const About = () => {
 
             <div className='mt-auto'>
               <p className='grid-headtext'>Hi I&apos;m Samson</p>
-              <p className='grid-subtext'>With 2 years of experience in web development, I create modern, responsive, and user-friendly websites.</p>
+              <p className='grid-subtext'>
+                With over 3 years of experience in web development, I create modern, responsive, and user-friendly websites.
+              </p>
             </div>
           </div>
         </div>

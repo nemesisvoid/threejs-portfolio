@@ -38,7 +38,7 @@ const Footer = () => {
           />
         </a>
       </div>
-      <p className='text-white-500'>&copy; 2024 Samson. All rights reserved</p>
+      <p className='text-white-500'>&copy; {new Date().getFullYear()} Samson. All rights reserved</p>
     </footer>
   );
 };
