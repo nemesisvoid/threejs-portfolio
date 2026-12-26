@@ -98,8 +98,8 @@ export const myProjects = [
     title: 'MedAssist AI - Telehealth and Appointment Booking',
     desc: 'Patients book in-person or video visits, message their doctor in real time and receive a visit summary. Google Gemini reviews the intake form and drafts notes for the doctor to edit.',
     subdesc: 'Built with Next.js, Prisma, PostgreSQL, Socket.IO and LiveKit, with separate patient, doctor and admin dashboards.',
-    href: 'https://github.com/nemesisvoid/med-assist-ai',
-    linkLabel: 'View Code',
+    href: 'https://med-assist-ai-eight.vercel.app/',
+    extraLinks: [{ label: 'View Code', href: 'https://github.com/nemesisvoid/med-assist-ai' }],
     texture: '/textures/project/medassist.mp4',
     logo: '/assets/logo-medassist.svg',
     logoStyle: {
