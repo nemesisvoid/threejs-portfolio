@@ -9,6 +9,7 @@ const Projects = () => {
   const projectsCount = myProjects.length;
   const [selectedIndex, setSelectedIndex] = useState(0);
   const currentProject = myProjects[selectedIndex];
+  const projectLinks = [{ label: currentProject.linkLabel ?? 'Live Site', href: currentProject.href }, ...(currentProject.extraLinks ?? [])];
 
   const handleNav = direction => {
     setSelectedIndex(prevIndex => {
@@ -64,18 +65,23 @@ const Projects = () => {
               ))}
             </div>
 
-            <a
-              href={currentProject.href}
-              target='_blank'
-              rel='noreferrer'
-              className='flex items-center gap-2 cursor-pointer text-white-600 z-10'>
-              <p>{currentProject.linkLabel ?? 'Live Site'}</p>
-              <img
-                src='assets/arrow-up.png'
-                className='w-3 h-3'
-                alt='arrow'
-              />
-            </a>
+            <div className='flex items-center flex-wrap gap-x-6 gap-y-3 z-10'>
+              {projectLinks.map(({ label, href }) => (
+                <a
+                  key={href}
+                  href={href}
+                  target='_blank'
+                  rel='noreferrer'
+                  className='flex items-center gap-2 cursor-pointer text-white-600'>
+                  <p>{label}</p>
+                  <img
+                    src='assets/arrow-up.png'
+                    className='w-3 h-3'
+                    alt=''
+                  />
+                </a>
+              ))}
+            </div>
           </div>
 
           <div className='flex items-center justify-between mt-7 z-10'>

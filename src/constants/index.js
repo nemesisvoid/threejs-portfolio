@@ -65,7 +65,7 @@ const projectTags = {
 
 export const myProjects = [
   {
-    title: 'Bizabeza - Travel and Experiences Marketplace',
+    title: 'Bizabeza - Travel and Experience App',
     desc: 'A Nigerian marketplace where people book stays, transport and local experiences in one checkout, on the web and in the Android and iOS apps.',
     subdesc: 'I worked on the design and layout of the mobile app, fixed bugs and styling issues, and worked on the website.',
     href: 'https://bizabeza.com/',
@@ -112,9 +112,11 @@ export const myProjects = [
   },
   {
     title: 'UITH - Teaching Hospital Website',
-    desc: 'The public website of the University of Ilorin Teaching Hospital. Patients can find medical services, departments, clinic days and emergency information, and students can find schools and admissions.',
-    subdesc: 'I built it with React, TypeScript and Tailwind CSS as part of my work at the hospital, where I also build the online application and payslip systems.',
+    desc: 'The public website of the University of Ilorin Teaching Hospital, and its online applications for schools, internships and jobs. Applicants fill in their form, save their progress, check their status and download a printable copy.',
+    subdesc:
+      'I built both as part of my work at the hospital, along with the staff admin dashboard and payslip system. The website uses React, TypeScript and Tailwind CSS.',
     href: 'https://uithilorin.org.ng/',
+    extraLinks: [{ label: 'Applications', href: 'https://apply.uithilorin.org.ng/' }],
     texture: '/textures/project/uith.mp4',
     logo: '/assets/logo-uith.png',
     logoStyle: {
